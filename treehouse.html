@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>留言树屋 · Ren</title>
+  <meta name="description" content="联系 Ren：欢迎交流项目、技术或学习上的想法，也可以在留言树屋给我留一张纸条。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <nav class="side-nav" aria-label="主导航">
+    <ul>
+      <li><a href="index.html"><span class="ic">🏠</span>封面页面</a></li>
+      <li><a href="home.html"><span class="ic">🌻</span>我的主页</a></li>
+      <li><a href="detail.html"><span class="ic">🎈</span>兴趣爱好</a></li>
+      <li><a href="treehouse.html" class="is-active" aria-current="page"><span class="ic">🏡</span>留言树屋</a></li>
+      <li><a href="toy.html"><span class="ic">🍬</span>软糖玩具</a></li>
+      <li><a href="dress.html"><span class="ic">👒</span>换装小屋</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="page-inner">
+
+      <header class="treehouse-hero" data-reveal>
+        <div>
+          <h1>🏡 留言树屋</h1>
+          <p>欢迎来到我的树屋。这里没有访客登记，也没有必须回答的问题——你可以只是路过，也可以留下一张纸条。</p>
+          <p>不管是项目合作、技术交流，还是单纯想打个招呼，我都会认真读完每一条留言。</p>
+          <p>小树屋的灯一直亮着，随时等你来敲门。</p>
+        </div>
+        <div class="treehouse-art">
+          <svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一棵挂着小屋的暖色大树">
+            <defs>
+              <linearGradient id="tSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD7AC"/><stop offset="1" stop-color="#FFF6E4"/></linearGradient>
+              <linearGradient id="tGround" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFDD94"/><stop offset="1" stop-color="#FFC76E"/></linearGradient>
+              <radialGradient id="tSun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFBE6"/><stop offset=".5" stop-color="#FFE79A" stop-opacity=".85"/><stop offset="1" stop-color="#FFD36E" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="560" height="400" fill="url(#tSky)"/>
+            <circle cx="478" cy="78" r="96" fill="url(#tSun)"/>
+            <circle cx="478" cy="78" r="36" fill="#FFF4C2"/>
+            <g class="svg-drift" fill="#fff" opacity=".9"><ellipse cx="96" cy="70" rx="62" ry="22"/><ellipse cx="70" cy="54" rx="34" ry="24"/><ellipse cx="124" cy="50" rx="38" ry="26"/></g>
+            <path d="M0,318 C120,282 240,310 360,300 C450,292 520,282 560,290 L560,400 L0,400 Z" fill="#FFBE8C"/>
+            <path d="M0,352 C140,332 300,362 560,342 L560,400 L0,400 Z" fill="url(#tGround)"/>
+
+            <!-- 大树 -->
+            <ellipse cx="282" cy="364" rx="96" ry="12" fill="#E9A85A" opacity=".45"/>
+            <path d="M246,362 C260,300 264,240 256,176 L306,176 C300,240 304,300 320,362 Z" fill="#9C6B45"/>
+            <circle cx="176" cy="150" r="84" fill="#FF9A6B"/>
+            <circle cx="388" cy="152" r="86" fill="#FF9A6B"/>
+            <circle cx="282" cy="92" r="104" fill="#FFA873"/>
+            <circle cx="214" cy="70" r="76" fill="#FFB86B"/>
+            <circle cx="350" cy="66" r="78" fill="#FF8A7A"/>
+            <circle cx="282" cy="30" r="70" fill="#FFC766"/>
+            <g fill="#FFE08A" opacity=".55"><circle cx="200" cy="52" r="28"/><circle cx="340" cy="40" r="24"/><circle cx="150" cy="130" r="22"/><circle cx="410" cy="120" r="24"/></g>
+
+            <!-- 树屋 -->
+            <g>
+              <rect x="212" y="112" width="136" height="92" rx="14" fill="#FFF1DC" stroke="#E9B877" stroke-width="5"/>
+              <path d="M194,120 L280,54 L366,120 Z" fill="#FF8F6B" stroke="#E9734F" stroke-width="5" stroke-linejoin="round"/>
+              <rect x="262" y="152" width="36" height="52" rx="18" fill="#C99466"/>
+              <circle cx="290" cy="180" r="3.5" fill="#FFF4C2"/>
+              <rect x="226" y="132" width="26" height="26" rx="7" fill="#FFF4C2" stroke="#E9B877" stroke-width="3"/>
+              <rect x="308" y="132" width="26" height="26" rx="7" fill="#FFF4C2" stroke="#E9B877" stroke-width="3"/>
+              <path d="M214,204 L346,204" stroke="#C99466" stroke-width="9" stroke-linecap="round"/>
+            </g>
+
+            <!-- 梯子 -->
+            <g stroke="#C99466" stroke-width="5" stroke-linecap="round">
+              <path d="M266,208 L248,360"/><path d="M294,208 L276,360"/>
+              <path d="M263,232 L291,232"/><path d="M259,262 L287,262"/><path d="M255,292 L283,292"/><path d="M251,322 L279,322"/>
+            </g>
+
+            <!-- 挂着的小纸条 -->
+            <g class="svg-sway">
+              <path d="M140,214 L140,238" stroke="#C98A5A" stroke-width="3"/>
+              <rect x="124" y="238" width="32" height="36" rx="6" fill="#FFFDF8" stroke="#EFC592" stroke-width="3"/>
+              <path d="M131,250 h18 M131,259 h14" stroke="#F3C78E" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g class="svg-sway d1">
+              <path d="M396,222 L396,240" stroke="#C98A5A" stroke-width="3"/>
+              <rect x="380" y="240" width="32" height="36" rx="6" fill="#FFD0C2" stroke="#F0A58C" stroke-width="3"/>
+              <path d="M387,252 h18 M387,261 h14" stroke="#F0A58C" stroke-width="3" stroke-linecap="round"/>
+            </g>
+
+            <!-- 吉祥物 -->
+            <image href="assets/img/mascot.png" x="424" y="234" width="124" height="146"/>
+          </svg>
+        </div>
+      </header>
+
+      <section class="section" aria-labelledby="contact-title">
+        <div class="section-head" data-reveal>
+          <span class="kicker">Contact</span>
+          <h2 id="contact-title">联系方式</h2>
+          <p>选一个你顺手的方式，或者直接写张纸条。</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-list" data-reveal>
+            <a class="contact-item" href="mailto:2905556873@qq.com">
+              <span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+              <span><span class="k">Email</span><span class="v">2905556873@qq.com</span></span>
+            </a>
+            <a class="contact-item" href="#" aria-label="GitHub">
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
+              <span><span class="k">GitHub</span><span class="v">github.com/ren</span></span>
+            </a>
+            <a class="contact-item" href="#" aria-label="微信">
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+              <span><span class="k">微信</span><span class="v">ren_wechat</span></span>
+            </a>
+            <a class="contact-item" href="#" aria-label="知乎">
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4V4z"/><path d="M9 9h6M9 12h4"/></svg></span>
+              <span><span class="k">知乎</span><span class="v">@Ren</span></span>
+            </a>
+            <div class="contact-item">
+              <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <span><span class="k">响应时间</span><span class="v">通常 24 小时内</span></span>
+            </div>
+          </div>
+
+          <form class="form card" id="contact-form" novalidate data-reveal data-reveal-delay="1">
+            <h3>给我留言</h3>
+            <p class="form-sub">填好后点击发送，会用你本机的邮件客户端打开一封写好的邮件，改完直接发出去就行。</p>
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">你的称呼</label>
+                <input class="input" type="text" id="cf-name" name="name" placeholder="怎么称呼你？" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="cf-email">你的邮箱</label>
+                <input class="input" type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email">
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-topic">主题</label>
+              <input class="input" type="text" id="cf-topic" name="topic" placeholder="想聊点什么？">
+            </div>
+            <div class="field">
+              <label for="cf-message">留言内容</label>
+              <textarea class="textarea" id="cf-message" name="message" placeholder="简单说说你想聊的事情……"></textarea>
+            </div>
+            <button class="btn btn-accent" type="submit">发送留言
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+            <p class="form-note">留言不会上传到任何服务器，只在你点击发送时生成一封本地邮件草稿。</p>
+            <p class="form-status" role="status"></p>
+            <a class="btn btn-ghost form-fallback" id="mail-link" href="#" hidden>用邮件客户端发送
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <div class="section-head" data-reveal>
+          <span class="kicker">FAQ</span>
+          <h2 id="faq-title">常见问题</h2>
+        </div>
+        <div class="faq">
+          <div class="faq-item card" data-reveal>
+            <h4>可以聊聊我的项目吗？</h4>
+            <p>当然可以。项目相关的问题我最乐意回答，尤其是技术选型和踩过的坑。</p>
+          </div>
+          <div class="faq-item card" data-reveal data-reveal-delay="1">
+            <h4>能一起做项目吗？</h4>
+            <p>可以。我目前主要找前端与工具开发方向的实习或合作机会，时间投入和合作方式都可以聊。</p>
+          </div>
+          <div class="faq-item card" data-reveal data-reveal-delay="2">
+            <h4>能提供简历或作品集吗？</h4>
+            <p>没问题，在邮件里说明用途，我会把 PDF 版本发给你。</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a class="brand" href="index.html">
+          <img src="assets/img/mascot-face.png" alt="">
+          <span>Ren 的小天地</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">封面页面</a>
+          <a href="home.html">我的主页</a>
+          <a href="detail.html">兴趣爱好</a>
+          <a href="treehouse.html">留言树屋</a>
+          <a href="toy.html">软糖玩具</a>
+          <a href="dress.html">换装小屋</a>
+        </div>
+        <p>© <span data-year>2026</span> Ren. 保留所有权利。纯静态页面，没有外部依赖。</p>
+      </footer>
+    </div>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

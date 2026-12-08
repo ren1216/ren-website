@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的主页 · Ren</title>
+  <meta name="description" content="Ren 的个人主页：关于我、技能与工具、代码之外，以及一张可以点击的兴趣导图。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <nav class="side-nav" aria-label="主导航">
+    <ul>
+      <li><a href="index.html"><span class="ic">🏠</span>封面页面</a></li>
+      <li><a href="home.html" class="is-active" aria-current="page"><span class="ic">🌻</span>我的主页</a></li>
+      <li><a href="detail.html"><span class="ic">🎈</span>兴趣爱好</a></li>
+      <li><a href="treehouse.html"><span class="ic">🏡</span>留言树屋</a></li>
+      <li><a href="toy.html"><span class="ic">🍬</span>软糖玩具</a></li>
+      <li><a href="dress.html"><span class="ic">👒</span>换装小屋</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="page-inner">
+
+      <!-- 欢迎语 -->
+      <header class="hero" data-reveal>
+        <h1>你好呀，我的旅人，欢迎走进我的小天地</h1>
+        <p class="lead">我是 Ren，现居武汉，就读于华中科技大学计算机科学与技术专业</p>
+        <p>我的兴趣爱好有很多，来到这个世界的这些年里，也经历了许许多多令人难以忘却的事</p>
+        <p>在这个页面中，藏着我的生活片段与心跳的节奏</p>
+        <p>比起冰冷的代码，我更喜欢赋予它一点温度，也习惯在喧嚣中找到属于自己的安静角落</p>
+        <div class="hero-divider" aria-hidden="true">✿</div>
+        <p>这是一张属于我的兴趣导图，寻找下方可点击的图标，你将进入不同的角落，那里记录着关于我的一切</p>
+        <p>愿你在穿越的过程中，也找到属于自己的片刻安宁与共鸣</p>
+      </header>
+
+      <!-- 兴趣导图 -->
+      <section class="map-wrap" aria-labelledby="map-title" data-reveal>
+        <h2 id="map-title" class="section-head" style="margin-bottom:14px">兴趣导图</h2>
+        <div class="map-card">
+          <svg viewBox="0 0 1200 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="兴趣导图：音乐、阅读、运动、摄影四个可点击的角落">
+            <defs>
+              <linearGradient id="mSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFD7AC"/><stop offset="1" stop-color="#FFF3DC"/>
+              </linearGradient>
+              <linearGradient id="mGround" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFDD94"/><stop offset="1" stop-color="#FFC76E"/>
+              </linearGradient>
+              <radialGradient id="mSun" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#FFFBE6"/><stop offset=".5" stop-color="#FFE79A" stop-opacity=".85"/><stop offset="1" stop-color="#FFD36E" stop-opacity="0"/>
+              </radialGradient>
+              <g id="mDaisy">
+                <g fill="#fff">
+                  <ellipse cx="0" cy="-11" rx="6" ry="9"/><ellipse cx="0" cy="11" rx="6" ry="9"/>
+                  <ellipse cx="-11" cy="0" rx="9" ry="6"/><ellipse cx="11" cy="0" rx="9" ry="6"/>
+                  <ellipse cx="-8" cy="-8" rx="7" ry="6" transform="rotate(-45 -8 -8)"/>
+                  <ellipse cx="8" cy="-8" rx="7" ry="6" transform="rotate(45 8 -8)"/>
+                  <ellipse cx="-8" cy="8" rx="7" ry="6" transform="rotate(45 -8 8)"/>
+                  <ellipse cx="8" cy="8" rx="7" ry="6" transform="rotate(-45 8 8)"/>
+                </g>
+                <circle r="7" fill="#FFB84D"/>
+              </g>
+              <g id="mBlob">
+                <path d="M-26,22 C-30,-4 -22,-28 0,-28 C22,-28 30,-4 26,22 C24,30 -24,30 -26,22 Z" fill="currentColor"/>
+                <circle cx="-9" cy="-6" r="5" fill="#3A2A22"/><circle cx="9" cy="-6" r="5" fill="#3A2A22"/>
+                <circle cx="-10.6" cy="-8" r="1.8" fill="#fff"/><circle cx="7.4" cy="-8" r="1.8" fill="#fff"/>
+                <path d="M-5,4 Q0,9 5,4" stroke="#3A2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <ellipse cx="-17" cy="3" rx="4" ry="2.6" fill="#FF9AA2" opacity=".7"/>
+                <ellipse cx="17" cy="3" rx="4" ry="2.6" fill="#FF9AA2" opacity=".7"/>
+              </g>
+            </defs>
+
+            <rect width="1200" height="540" fill="url(#mSky)"/>
+            <circle cx="1095" cy="95" r="130" fill="url(#mSun)"/>
+            <circle cx="1095" cy="95" r="50" fill="#FFF4C2"/>
+            <g class="svg-drift" fill="#fff" opacity=".9">
+              <ellipse cx="150" cy="90" rx="90" ry="32"/><ellipse cx="110" cy="66" rx="48" ry="36"/><ellipse cx="190" cy="60" rx="56" ry="40"/>
+            </g>
+            <g class="svg-drift d1" fill="#fff" opacity=".8">
+              <ellipse cx="640" cy="70" rx="80" ry="28"/><ellipse cx="605" cy="50" rx="44" ry="32"/><ellipse cx="675" cy="46" rx="50" ry="36"/>
+            </g>
+
+            <!-- 山丘与草地 -->
+            <path d="M0,300 C160,230 340,250 520,300 C700,350 900,240 1200,290 L1200,540 L0,540 Z" fill="#FFD0A8"/>
+            <path d="M0,360 C200,320 420,380 640,360 C860,340 1040,300 1200,340 L1200,540 L0,540 Z" fill="#FFBE8C"/>
+            <path d="M0,420 C240,390 480,430 720,415 C960,400 1100,380 1200,400 L1200,540 L0,540 Z" fill="url(#mGround)"/>
+
+            <!-- 小路 -->
+            <path d="M170,505 C250,520 310,425 410,415 C530,403 570,475 690,455 C810,435 840,365 950,377 C1050,388 1100,445 1175,432" fill="none" stroke="#FFF6E4" stroke-width="28" stroke-linecap="round" opacity=".9"/>
+            <path d="M170,505 C250,520 310,425 410,415 C530,403 570,475 690,455 C810,435 840,365 950,377 C1050,388 1100,445 1175,432" fill="none" stroke="#F3C78E" stroke-width="4" stroke-dasharray="14 14" stroke-linecap="round"/>
+
+            <!-- 小树与灌木 -->
+            <g transform="translate(360,360)">
+              <rect x="-8" y="0" width="16" height="52" rx="7" fill="#9C6B45"/>
+              <circle cx="0" cy="-24" r="44" fill="#FFB86B"/><circle cx="-26" cy="-6" r="28" fill="#FFC766"/><circle cx="28" cy="-4" r="26" fill="#FFA873"/>
+            </g>
+            <g transform="translate(900,330)">
+              <rect x="-8" y="0" width="16" height="56" rx="7" fill="#9C6B45"/>
+              <circle cx="0" cy="-26" r="48" fill="#FF9A6B"/><circle cx="-28" cy="-6" r="30" fill="#FFB86B"/><circle cx="30" cy="-4" r="28" fill="#FF8A7A"/>
+            </g>
+            <g fill="#A9D18E">
+              <circle cx="600" cy="400" r="30"/><circle cx="636" cy="410" r="22"/><circle cx="570" cy="412" r="20"/>
+              <circle cx="1130" cy="380" r="30"/><circle cx="1166" cy="392" r="22"/>
+            </g>
+
+            <!-- 小伙伴与花 -->
+            <g transform="translate(640,470) scale(.95)" style="color:#FFF1DC"><use href="#mBlob"/></g>
+            <g transform="translate(1010,480) scale(.95)" style="color:#FFD0C2"><use href="#mBlob"/></g>
+            <use href="#mDaisy" x="430" y="490"/><use href="#mDaisy" x="830" y="500"/><use href="#mDaisy" x="1140" y="500"/>
+            <use href="#mDaisy" x="250" y="440"/>
+
+            <!-- 吉祥物：从这里出发 -->
+            <image href="assets/img/mascot.png" x="24" y="352" width="152" height="179"/>
+
+            <!-- 四个可点击的角落 -->
+            <a href="detail.html#music" class="hotspot" aria-label="音乐">
+              <g transform="translate(250,232)">
+                <g class="hot-ic">
+                  <ellipse cx="0" cy="78" rx="48" ry="10" fill="#E9A85A" opacity=".35"/>
+                  <circle cx="0" cy="7" r="58" fill="#F3CFA0"/>
+                  <circle cx="0" cy="0" r="58" fill="#FFFDF8" stroke="#FFC24B" stroke-width="6"/>
+                  <g fill="#FF6F61">
+                    <rect x="-17" y="-26" width="7" height="42" rx="3.5"/><rect x="13" y="-32" width="7" height="42" rx="3.5"/>
+                    <path d="M-17,-26 L20,-32 L20,-19 L-17,-13 Z"/>
+                    <ellipse cx="-22" cy="16" rx="13" ry="9" transform="rotate(-20 -22 16)"/>
+                    <ellipse cx="8" cy="10" rx="13" ry="9" transform="rotate(-20 8 10)"/>
+                  </g>
+                </g>
+                <g class="hot-label">
+                  <rect x="-48" y="76" width="96" height="42" rx="21" fill="#FFFDF8" stroke="#EFC592" stroke-width="3"/>
+                  <text x="0" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#5C4033">音乐</text>
+                </g>
+              </g>
+            </a>
+            <a href="detail.html#reading" class="hotspot" aria-label="阅读">
+              <g transform="translate(500,290)">
+                <g class="hot-ic">
+                  <ellipse cx="0" cy="78" rx="48" ry="10" fill="#E9A85A" opacity=".35"/>
+                  <circle cx="0" cy="7" r="58" fill="#F3CFA0"/>
+                  <circle cx="0" cy="0" r="58" fill="#FFFDF8" stroke="#FFC24B" stroke-width="6"/>
+                  <path d="M-40,-18 C-26,-26 -10,-24 0,-16 C10,-24 26,-26 40,-18 L40,22 C26,14 10,16 0,24 C-10,16 -26,14 -40,22 Z" fill="#FF8F4C"/>
+                  <path d="M-34,-13 C-24,-19 -12,-17 -4,-11 L-4,17 C-12,11 -24,9 -34,14 Z" fill="#FFF7E6"/>
+                  <path d="M34,-13 C24,-19 12,-17 4,-11 L4,17 C12,11 24,9 34,14 Z" fill="#FFF7E6"/>
+                  <line x1="0" y1="-16" x2="0" y2="24" stroke="#E06A3B" stroke-width="3"/>
+                </g>
+                <g class="hot-label">
+                  <rect x="-48" y="76" width="96" height="42" rx="21" fill="#FFFDF8" stroke="#EFC592" stroke-width="3"/>
+                  <text x="0" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#5C4033">阅读</text>
+                </g>
+              </g>
+            </a>
+            <a href="detail.html#sport" class="hotspot" aria-label="运动">
+              <g transform="translate(760,228)">
+                <g class="hot-ic">
+                  <ellipse cx="0" cy="78" rx="48" ry="10" fill="#E9A85A" opacity=".35"/>
+                  <circle cx="0" cy="7" r="58" fill="#F3CFA0"/>
+                  <circle cx="0" cy="0" r="58" fill="#FFFDF8" stroke="#FFC24B" stroke-width="6"/>
+                  <path d="M-40,14 C-40,0 -30,-4 -20,-10 C-14,-14 -12,-24 -6,-26 C2,-22 6,-10 18,-6 C32,-2 42,4 42,16 C42,22 38,24 32,24 L-34,24 C-40,24 -40,20 -40,14 Z" fill="#FF8F4C"/>
+                  <rect x="-42" y="21" width="86" height="11" rx="5.5" fill="#FFF7E6" stroke="#EFC592" stroke-width="2"/>
+                  <path d="M2,-12 L12,-8 M6,-4 L16,0 M10,4 L20,8" stroke="#FFF7E6" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <g class="hot-label">
+                  <rect x="-48" y="76" width="96" height="42" rx="21" fill="#FFFDF8" stroke="#EFC592" stroke-width="3"/>
+                  <text x="0" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#5C4033">运动</text>
+                </g>
+              </g>
+            </a>
+            <a href="detail.html#photo" class="hotspot" aria-label="摄影">
+              <g transform="translate(1040,300)">
+                <g class="hot-ic">
+                  <ellipse cx="0" cy="78" rx="48" ry="10" fill="#E9A85A" opacity=".35"/>
+                  <circle cx="0" cy="7" r="58" fill="#F3CFA0"/>
+                  <circle cx="0" cy="0" r="58" fill="#FFFDF8" stroke="#FFC24B" stroke-width="6"/>
+                  <rect x="-38" y="-20" width="76" height="50" rx="14" fill="#FF8F4C"/>
+                  <rect x="-14" y="-30" width="28" height="14" rx="6" fill="#FFC24B"/>
+                  <circle cx="0" cy="5" r="17" fill="#FFF7E6"/><circle cx="0" cy="5" r="10" fill="#5C4033"/>
+                  <circle cx="-3.5" cy="1.5" r="3" fill="#fff" opacity=".8"/>
+                </g>
+                <g class="hot-label">
+                  <rect x="-48" y="76" width="96" height="42" rx="21" fill="#FFFDF8" stroke="#EFC592" stroke-width="3"/>
+                  <text x="0" y="105" text-anchor="middle" font-size="22" font-weight="700" fill="#5C4033">摄影</text>
+                </g>
+              </g>
+            </a>
+          </svg>
+        </div>
+        <div class="map-legend">
+          <a href="detail.html#music">🎵 音乐</a>
+          <a href="detail.html#reading">📖 阅读</a>
+          <a href="detail.html#sport">🏃 运动</a>
+          <a href="detail.html#photo">📷 摄影</a>
+        </div>
+      </section>
+
+      <!-- 关于我 -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-head" data-reveal>
+          <span class="kicker">About</span>
+          <h2 id="about-title">关于我</h2>
+          <p>一个正在把兴趣变成技能的大学生。</p>
+        </div>
+        <div class="about-grid">
+          <aside class="profile card" data-reveal>
+            <div class="avatar-lg"><img src="assets/img/mascot-face.png" alt="Ren 的头像"></div>
+            <h3>Ren</h3>
+            <div class="role">计算机科学与技术 · 在读</div>
+            <ul class="profile-list">
+              <li><span class="k">学校</span><span class="v">华中科技大学</span></li>
+              <li><span class="k">专业</span><span class="v">计算机科学与技术</span></li>
+              <li><span class="k">入学</span><span class="v">2026 年</span></li>
+              <li><span class="k">所在地</span><span class="v">中国 · 武汉</span></li>
+              <li><span class="k">邮箱</span><span class="v">2905556873@qq.com</span></li>
+            </ul>
+            <div class="profile-tags">
+              <span class="tag">前端</span><span class="tag">Python</span><span class="tag">UI</span>
+            </div>
+          </aside>
+          <div class="prose card" data-reveal data-reveal-delay="1">
+            <p class="lead-p">你好，我是 Ren，一个普通的大一学生，也是那种坐不住、看到有意思的东西就想动手做出来的人。</p>
+            <p>我的日常大概是这样：上课、写代码、回头把当天踩过的坑整理成笔记。比起纯理论，我更喜欢在真实的问题里学习——所以我的很多技术，都是在做项目的过程中被逼出来的。</p>
+            <p>刚开学的那段时间，我常常感到迷茫。好在 AI 的发展给了我一段很不错的求学体验——遇到不会的问题，随时都能得到答案。虽然我现在的技术还十分稚嫩，但我相信只要不断学习、持续积累，总能一步步熟练起来，把一个个项目完整地做出来，也在这个过程中不断提升自己对计算机的兴趣。</p>
+            <p>课余时间我会做一些小实验，读点书，偶尔写写长文。也在慢慢学习怎么把设计放进代码里，让界面不只是「能看」，而是真的好用。</p>
+            <p>如果你也在做类似的事情，或者只是单纯想交流学习，欢迎随时找我。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 技能 -->
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-head" data-reveal>
+          <span class="kicker">Skills</span>
+          <h2 id="skills-title">技能与工具</h2>
+          <p>用得越久越熟，用得越少越诚实。</p>
+        </div>
+        <div class="grid g-3">
+          <div class="skill-group card" data-reveal>
+            <h3><span class="dot"></span>开发</h3>
+            <div class="skill-row"><div class="name">HTML / CSS <em>熟练</em></div><div class="note">语义化结构、响应式布局、动效细节</div></div>
+            <div class="skill-row"><div class="name">C++ <em>学习中</em></div><div class="note">语法基础、算法与数据结构练习</div></div>
+            <div class="skill-row"><div class="name">Python <em>熟悉</em></div><div class="note">数据处理、自动化脚本</div></div>
+            <div class="skill-row"><div class="name">Git <em>熟练</em></div><div class="note">分支管理、提交规范、协作流程</div></div>
+          </div>
+          <div class="skill-group card" data-reveal data-reveal-delay="1">
+            <h3><span class="dot"></span>设计与工具</h3>
+            <div class="skill-row"><div class="name">Figma <em>熟悉</em></div><div class="note">原型设计、设计系统梳理</div></div>
+            <div class="skill-row"><div class="name">Vite <em>熟悉</em></div><div class="note">工程化构建、依赖优化</div></div>
+            <div class="skill-row"><div class="name">Postman <em>了解</em></div><div class="note">接口调试与文档</div></div>
+            <div class="skill-row"><div class="name">Linux <em>了解</em></div><div class="note">常用命令、基础部署</div></div>
+          </div>
+          <div class="skill-group card" data-reveal data-reveal-delay="2">
+            <h3><span class="dot"></span>正在补齐</h3>
+            <div class="skill-row"><div class="name">数据库设计 <em>学习中</em></div><div class="note">MySQL 索引与查询优化</div></div>
+            <div class="skill-row"><div class="name">Electron <em>学习中</em></div><div class="note">桌面应用与本地存储</div></div>
+            <div class="skill-row"><div class="name">算法与数据结构 <em>学习中</em></div><div class="note">按周刷题打基础</div></div>
+            <div class="skill-row"><div class="name">技术写作 <em>长期练习</em></div><div class="note">每周一篇技术笔记</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 代码之外 -->
+      <section class="section" id="beyond" aria-labelledby="beyond-title">
+        <div class="section-head" data-reveal>
+          <span class="kicker">Beyond code</span>
+          <h2 id="beyond-title">代码之外</h2>
+          <p>让我保持好奇心的那些事。拍照这件事，也都收在兴趣营地里。</p>
+        </div>
+        <div class="interest-grid">
+          <a class="interest card" href="detail.html#reading" data-reveal>
+            <div class="ic">📖</div>
+            <h4>阅读</h4>
+            <p>技术书之外，也看设计和人物传记。</p>
+          </a>
+          <a class="interest card" href="detail.html#music" data-reveal data-reveal-delay="1">
+            <div class="ic">🎵</div>
+            <h4>音乐</h4>
+            <p>写代码时循环播放的固定歌单。</p>
+          </a>
+          <a class="interest card" href="detail.html#sport" data-reveal data-reveal-delay="2">
+            <div class="ic">🏃</div>
+            <h4>跑步</h4>
+            <p>每天五公里，用来想清楚问题。</p>
+          </a>
+          <a class="interest card" href="detail.html#photo" data-reveal data-reveal-delay="3">
+            <div class="ic">📷</div>
+            <h4>摄影</h4>
+            <p>把路过的光和影存下来。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" data-reveal>
+        <div class="cta-band">
+          <div>
+            <h2>还想多了解一点？</h2>
+            <p>去兴趣营地看看我的私藏，或者到留言树屋给我留张纸条。</p>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="detail.html">兴趣营地</a>
+            <a class="btn btn-ghost" href="treehouse.html">留言树屋</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a class="brand" href="index.html">
+          <img src="assets/img/mascot-face.png" alt="">
+          <span>Ren 的小天地</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">封面页面</a>
+          <a href="home.html">我的主页</a>
+          <a href="detail.html">兴趣爱好</a>
+          <a href="treehouse.html">留言树屋</a>
+          <a href="toy.html">软糖玩具</a>
+          <a href="dress.html">换装小屋</a>
+        </div>
+        <p>© <span data-year>2026</span> Ren. 保留所有权利。纯静态页面，没有外部依赖。</p>
+      </footer>
+    </div>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

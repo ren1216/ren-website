@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>欢迎来到我的首页 · Ren</title>
+  <meta name="description" content="Ren 的个人介绍网站：计算机专业在读大学生，喜欢把想法做成能跑起来的东西。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="cover">
+    <!-- 手绘暖色场景：天空 → 远山 → 草地 → 大树 → 池塘与小伙伴 -->
+    <svg class="cover-scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFC79A"/>
+          <stop offset=".5" stop-color="#FFE4BE"/>
+          <stop offset="1" stop-color="#FFF5E2"/>
+        </linearGradient>
+        <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#FFFBE6"/>
+          <stop offset=".45" stop-color="#FFE79A" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#FFD36E" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFDD94"/>
+          <stop offset="1" stop-color="#FFC76E"/>
+        </linearGradient>
+        <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#D6F1EC"/>
+          <stop offset="1" stop-color="#A8DBD8"/>
+        </linearGradient>
+
+        <g id="daisy">
+          <g fill="#fff">
+            <ellipse cx="0" cy="-11" rx="6" ry="9"/><ellipse cx="0" cy="11" rx="6" ry="9"/>
+            <ellipse cx="-11" cy="0" rx="9" ry="6"/><ellipse cx="11" cy="0" rx="9" ry="6"/>
+            <ellipse cx="-8" cy="-8" rx="7" ry="6" transform="rotate(-45 -8 -8)"/>
+            <ellipse cx="8" cy="-8" rx="7" ry="6" transform="rotate(45 8 -8)"/>
+            <ellipse cx="-8" cy="8" rx="7" ry="6" transform="rotate(45 -8 8)"/>
+            <ellipse cx="8" cy="8" rx="7" ry="6" transform="rotate(-45 8 8)"/>
+          </g>
+          <circle r="7" fill="#FFB84D"/>
+        </g>
+        <g id="tulip">
+          <path d="M0,0 L0,26" stroke="#8FBF73" stroke-width="4" stroke-linecap="round"/>
+          <path d="M0,6 C-14,6 -16,-10 -8,-16 C-4,-10 0,-8 0,-8 C0,-8 4,-10 8,-16 C16,-10 14,6 0,6 Z" fill="#FF8F7A"/>
+        </g>
+        <g id="mush">
+          <rect x="-7" y="0" width="14" height="17" rx="6" fill="#FFF3E0"/>
+          <path d="M-19,3 C-19,-17 19,-17 19,3 Z" fill="#FF7F6B"/>
+          <circle cx="-7" cy="-5" r="3" fill="#fff"/><circle cx="6" cy="-8" r="2.4" fill="#fff"/>
+        </g>
+        <g id="blob">
+          <path d="M-26,22 C-30,-4 -22,-28 0,-28 C22,-28 30,-4 26,22 C24,30 -24,30 -26,22 Z" fill="currentColor"/>
+          <g class="svg-blink">
+            <circle cx="-9" cy="-6" r="5" fill="#3A2A22"/><circle cx="9" cy="-6" r="5" fill="#3A2A22"/>
+            <circle cx="-10.6" cy="-8" r="1.8" fill="#fff"/><circle cx="7.4" cy="-8" r="1.8" fill="#fff"/>
+          </g>
+          <path d="M-5,4 Q0,9 5,4" stroke="#3A2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <ellipse cx="-17" cy="3" rx="4" ry="2.6" fill="#FF9AA2" opacity=".7"/>
+          <ellipse cx="17" cy="3" rx="4" ry="2.6" fill="#FF9AA2" opacity=".7"/>
+        </g>
+        <g id="leaf">
+          <path d="M0,0 C6,-8 16,-8 20,0 C16,8 6,8 0,0 Z" fill="#FF9E6B"/>
+          <path d="M3,0 L16,0" stroke="#E07A45" stroke-width="1.4"/>
+        </g>
+        <g id="sparkle">
+          <path d="M0,-9 C1.5,-3 3,-1.5 9,0 C3,1.5 1.5,3 0,9 C-1.5,3 -3,1.5 -9,0 C-3,-1.5 -1.5,-3 0,-9 Z" fill="#FFF7D6"/>
+        </g>
+      </defs>
+
+      <!-- 天空与太阳 -->
+      <rect width="1600" height="900" fill="url(#sky)"/>
+      <circle cx="1300" cy="205" r="250" fill="url(#sunGlow)"/>
+      <circle cx="1300" cy="205" r="92" fill="#FFF4C2"/>
+      <g transform="translate(1300,205)">
+        <circle cx="-28" cy="-6" r="7" fill="#E08A4A"/><circle cx="28" cy="-6" r="7" fill="#E08A4A"/>
+        <path d="M-16,20 Q0,34 16,20" stroke="#E08A4A" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="-48" cy="14" rx="12" ry="7" fill="#FFB37A" opacity=".7"/>
+        <ellipse cx="48" cy="14" rx="12" ry="7" fill="#FFB37A" opacity=".7"/>
+      </g>
+
+      <!-- 云 -->
+      <g class="svg-drift" fill="#fff" opacity=".9">
+        <ellipse cx="250" cy="175" rx="110" ry="40"/><ellipse cx="200" cy="145" rx="60" ry="44"/><ellipse cx="290" cy="135" rx="70" ry="52"/>
+      </g>
+      <g class="svg-drift d1" fill="#fff" opacity=".8">
+        <ellipse cx="1010" cy="118" rx="90" ry="32"/><ellipse cx="970" cy="94" rx="50" ry="36"/><ellipse cx="1050" cy="90" rx="56" ry="40"/>
+      </g>
+      <g class="svg-drift d2" fill="#FFF4E0" opacity=".85">
+        <ellipse cx="1460" cy="400" rx="100" ry="34"/><ellipse cx="1415" cy="374" rx="56" ry="40"/>
+      </g>
+      <use href="#sparkle" x="420" y="120" class="svg-float"/>
+      <use href="#sparkle" x="1120" y="300" class="svg-float d1" transform="scale(1)"/>
+      <use href="#sparkle" x="620" y="80" class="svg-float d2"/>
+
+      <!-- 远山 -->
+      <path d="M0,540 C180,450 400,470 600,530 C820,600 1080,470 1320,500 C1450,515 1540,540 1600,560 L1600,900 L0,900 Z" fill="#FFD0A8"/>
+      <g fill="#FFB98A">
+        <circle cx="210" cy="492" r="46"/><circle cx="262" cy="505" r="36"/><circle cx="1180" cy="496" r="50"/><circle cx="1236" cy="512" r="36"/>
+      </g>
+      <path d="M0,610 C240,560 470,620 700,610 C930,600 1150,540 1380,580 C1470,595 1550,610 1600,620 L1600,900 L0,900 Z" fill="#FFBE8C"/>
+      <g fill="#A9D18E">
+        <circle cx="420" cy="600" r="42"/><circle cx="470" cy="612" r="32"/><circle cx="372" cy="614" r="30"/>
+        <circle cx="1090" cy="590" r="44"/><circle cx="1140" cy="604" r="34"/>
+      </g>
+
+      <!-- 草地 -->
+      <path d="M0,690 C260,650 520,690 800,680 C1080,670 1340,640 1600,680 L1600,900 L0,900 Z" fill="url(#meadow)"/>
+      <ellipse cx="820" cy="720" rx="520" ry="30" fill="#FFE7A8" opacity=".6"/>
+      <ellipse cx="1320" cy="800" rx="300" ry="34" fill="#FFE7A8" opacity=".45"/>
+
+      <!-- 左侧：相机小树 -->
+      <g transform="translate(170,612)">
+        <rect x="-12" y="0" width="24" height="86" rx="10" fill="#9C6B45"/>
+        <circle cx="0" cy="-44" r="76" fill="#FFB86B"/>
+        <circle cx="-48" cy="-12" r="46" fill="#FFC766"/>
+        <circle cx="50" cy="-10" r="44" fill="#FFA873"/>
+        <g class="svg-float d1" transform="translate(0,-40)">
+          <rect x="-40" y="-26" width="80" height="54" rx="14" fill="#FFF7E6" stroke="#E9B877" stroke-width="4"/>
+          <rect x="-15" y="-37" width="30" height="14" rx="6" fill="#FFD877"/>
+          <circle cx="0" cy="2" r="18" fill="#5C4033"/><circle cx="0" cy="2" r="10" fill="#FF9E7D"/>
+          <circle cx="-4" cy="-2" r="3.5" fill="#fff" opacity=".8"/>
+        </g>
+      </g>
+
+      <!-- 中央：大树 -->
+      <g>
+        <ellipse cx="820" cy="706" rx="150" ry="18" fill="#E9A85A" opacity=".45"/>
+        <path d="M735,705 C752,640 760,570 752,500 C700,470 640,450 590,415 L612,388 C668,420 722,438 770,446 C776,392 770,340 756,300 L862,300 C852,348 856,400 868,448 C918,440 972,420 1024,388 L1042,416 C984,452 920,478 866,504 C858,572 872,642 900,705 Z" fill="#9C6B45"/>
+        <path d="M770,446 C778,400 776,350 766,310" stroke="#7E5233" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+        <path d="M806,690 C812,620 806,560 812,500" stroke="#7E5233" stroke-width="5" fill="none" stroke-linecap="round" opacity=".4"/>
+        <path d="M770,640 q16,-10 30,0" stroke="#7E5233" stroke-width="4" fill="none" stroke-linecap="round" opacity=".4"/>
+        <!-- 树冠 -->
+        <circle cx="640" cy="300" r="120" fill="#FF9A6B"/>
+        <circle cx="960" cy="310" r="125" fill="#FF9A6B"/>
+        <circle cx="800" cy="200" r="150" fill="#FFA873"/>
+        <circle cx="700" cy="160" r="110" fill="#FFB86B"/>
+        <circle cx="900" cy="150" r="115" fill="#FF8A7A"/>
+        <circle cx="560" cy="205" r="95" fill="#FFB86B"/>
+        <circle cx="1040" cy="215" r="100" fill="#FFB86B"/>
+        <circle cx="800" cy="92" r="105" fill="#FFC766"/>
+        <circle cx="690" cy="285" r="90" fill="#FFC766" opacity=".92"/>
+        <circle cx="910" cy="295" r="88" fill="#FFA873" opacity=".92"/>
+        <g fill="#FFE08A" opacity=".55">
+          <circle cx="660" cy="120" r="42"/><circle cx="885" cy="100" r="36"/><circle cx="560" cy="210" r="30"/>
+          <circle cx="1010" cy="190" r="34"/><circle cx="765" cy="235" r="30"/><circle cx="800" cy="70" r="26"/>
+        </g>
+        <g fill="#F07F55" opacity=".5">
+          <ellipse cx="720" cy="185" rx="11" ry="5" transform="rotate(-20 720 185)"/>
+          <ellipse cx="850" cy="215" rx="11" ry="5" transform="rotate(20 850 215)"/>
+          <ellipse cx="620" cy="265" rx="11" ry="5" transform="rotate(15 620 265)"/>
+          <ellipse cx="985" cy="285" rx="11" ry="5" transform="rotate(-15 985 285)"/>
+          <ellipse cx="780" cy="150" rx="11" ry="5" transform="rotate(10 780 150)"/>
+        </g>
+      </g>
+
+      <!-- 树枝上的书和苹果 -->
+      <g transform="translate(1128,322)"><g class="svg-float">
+        <path d="M-56,34 L-4,26 L-4,70 L-56,78 Z" fill="#FFF7E6" stroke="#E9B877" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M56,34 L4,26 L4,70 L56,78 Z" fill="#FFF7E6" stroke="#E9B877" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M-62,40 L-4,32 L4,32 L62,40 L62,86 L4,78 L-4,78 L-62,86 Z" fill="#FF8F6B" opacity=".28"/>
+        <circle cx="0" cy="2" r="25" fill="#FF6F61"/>
+        <path d="M0,-22 C-2,-32 4,-38 10,-38" stroke="#8B5E3C" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M8,-34 C18,-42 30,-36 28,-26 C20,-22 12,-26 8,-34 Z" fill="#9CCB7A"/>
+        <ellipse cx="-9" cy="-6" rx="6" ry="9" fill="#fff" opacity=".35"/>
+      </g></g>
+
+      <!-- 长椅和小伙伴 -->
+      <g transform="translate(400,668)">
+        <rect x="-70" y="-36" width="140" height="9" rx="4.5" fill="#B9835A"/>
+        <rect x="-70" y="-20" width="140" height="9" rx="4.5" fill="#B9835A"/>
+        <rect x="-58" y="-40" width="9" height="64" rx="4.5" fill="#9C6B45"/>
+        <rect x="49" y="-40" width="9" height="64" rx="4.5" fill="#9C6B45"/>
+        <rect x="-80" y="4" width="160" height="11" rx="5.5" fill="#C99466"/>
+      </g>
+      <g transform="translate(400,646)" style="color:#FFD877"><use href="#blob"/></g>
+
+      <!-- 爱心气球 -->
+      <g transform="translate(430,372)"><g class="svg-sway">
+        <path d="M0,56 C-10,120 -4,170 6,205" stroke="#C98A5A" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M0,46 C-58,6 -52,-44 -24,-48 C-10,-50 0,-40 0,-30 C0,-40 10,-50 24,-48 C52,-44 58,6 0,46 Z" fill="#FF8FA3"/>
+        <ellipse cx="-22" cy="-22" rx="9" ry="13" fill="#fff" opacity=".45" transform="rotate(-25 -22 -22)"/>
+        <path d="M-7,47 L7,47 L0,58 Z" fill="#F0708A"/>
+      </g></g>
+      <!-- 音符气球 -->
+      <g transform="translate(1222,338)"><g class="svg-sway d1">
+        <path d="M0,69 C8,120 2,165 -6,196" stroke="#C98A5A" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <ellipse cx="0" cy="0" rx="52" ry="62" fill="#FF8F6B"/>
+        <ellipse cx="-18" cy="-26" rx="10" ry="16" fill="#fff" opacity=".4" transform="rotate(-25 -18 -26)"/>
+        <g fill="#FFF3C4">
+          <rect x="-15" y="-26" width="6" height="40" rx="3"/><rect x="11" y="-32" width="6" height="40" rx="3"/>
+          <path d="M-15,-26 L17,-32 L17,-20 L-15,-14 Z"/>
+          <ellipse cx="-19" cy="14" rx="11" ry="8" transform="rotate(-20 -19 14)"/>
+          <ellipse cx="7" cy="8" rx="11" ry="8" transform="rotate(-20 7 8)"/>
+        </g>
+        <path d="M-7,60 L7,60 L0,71 Z" fill="#F0704A"/>
+      </g></g>
+
+      <!-- 池塘 -->
+      <g>
+        <ellipse cx="330" cy="806" rx="252" ry="62" fill="url(#pond)"/>
+        <ellipse cx="330" cy="806" rx="252" ry="62" fill="none" stroke="#FFF6E4" stroke-width="6"/>
+        <path d="M170,792 q20,-8 40,0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+        <path d="M400,824 q20,-8 40,0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+        <ellipse cx="250" cy="812" rx="36" ry="11" fill="#9CCB7A"/>
+        <ellipse cx="440" cy="796" rx="28" ry="9" fill="#A9D18E"/>
+        <g transform="translate(250,798)">
+          <ellipse cx="0" cy="0" rx="24" ry="16" fill="#8FC97A"/>
+          <circle cx="-12" cy="-14" r="9" fill="#8FC97A"/><circle cx="12" cy="-14" r="9" fill="#8FC97A"/>
+          <circle cx="-12" cy="-15" r="4.5" fill="#3A2A22"/><circle cx="12" cy="-15" r="4.5" fill="#3A2A22"/>
+          <path d="M-7,2 Q0,8 7,2" stroke="#3A2A22" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- 小伙伴、花和蘑菇 -->
+      <g transform="translate(1030,742) scale(1.1)" style="color:#FFF1DC"><use href="#blob"/></g>
+      <g transform="translate(1480,740) scale(1.25)" style="color:#FFD0C2"><use href="#blob"/></g>
+      <use href="#daisy" x="760" y="770" transform="scale(1)"/>
+      <use href="#daisy" x="96" y="760" transform="translate(96 760) scale(1.2) translate(-96 -760)"/>
+      <use href="#daisy" x="600" y="820"/>
+      <use href="#daisy" x="1180" y="836"/>
+      <use href="#daisy" x="1390" y="820"/>
+      <use href="#tulip" x="700" y="790"/>
+      <use href="#tulip" x="1120" y="800"/>
+      <use href="#tulip" x="1520" y="800"/>
+      <use href="#mush" x="890" y="790"/>
+      <use href="#mush" x="1300" y="770"/>
+      <use href="#mush" x="150" y="716"/>
+
+      <!-- 飘落的叶子 -->
+      <use href="#leaf" x="700" y="330" class="svg-fall"/>
+      <use href="#leaf" x="900" y="300" class="svg-fall d1"/>
+      <use href="#leaf" x="820" y="380" class="svg-fall d2"/>
+      <use href="#leaf" x="620" y="360" class="svg-fall d3"/>
+    </svg>
+
+    <!-- 封面名片 -->
+    <main class="cover-card">
+      <div class="cover-avatar">
+        <img src="assets/img/mascot-face.png" alt="Ren 的头像：一只拿着气球的小黄团子">
+      </div>
+      <h1>Ren</h1>
+      <p class="cover-school">华中科技大学<br>计算机科学与技术专业</p>
+      <p class="cover-hello">Welcome to my personal website!</p>
+      <p class="cover-hint">如果你想多了解我一点，请点一下</p>
+      <a class="btn-enter" href="home.html">Enter</a>
+
+      <nav class="cover-menu" aria-label="站内其它页面">
+        <a href="home.html"><span class="ic">🌻</span>我的主页</a>
+        <a href="detail.html"><span class="ic">🎈</span>兴趣爱好</a>
+        <a href="treehouse.html"><span class="ic">🏡</span>留言树屋</a>
+        <a href="toy.html"><span class="ic">🍬</span>软糖玩具</a>
+        <a href="dress.html"><span class="ic">👒</span>换装小屋</a>
+      </nav>
+    </main>
+
+    <!-- 吉祥物：原图裁出的小黄团子 -->
+    <img class="cover-mascot" src="assets/img/mascot.png" alt="拿着气球的小黄团子">
+
+    <p class="cover-tip">点 Enter 走进我的小天地</p>
+  </div>
+</body>
+</html>

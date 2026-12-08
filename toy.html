@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>软糖玩具 · Ren</title>
+  <meta name="description" content="抓一抓、拉一拉、抛一抛：红、橙、黄、绿和透明的五只软糖小熊在暖黄色桌面上滚来滚去。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <nav class="side-nav" aria-label="主导航">
+    <ul>
+      <li><a href="index.html"><span class="ic">🏠</span>封面页面</a></li>
+      <li><a href="home.html"><span class="ic">🌻</span>我的主页</a></li>
+      <li><a href="detail.html"><span class="ic">🎈</span>兴趣爱好</a></li>
+      <li><a href="treehouse.html"><span class="ic">🏡</span>留言树屋</a></li>
+      <li><a href="toy.html" class="is-active" aria-current="page"><span class="ic">🍬</span>软糖玩具</a></li>
+      <li><a href="dress.html"><span class="ic">👒</span>换装小屋</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="page-inner">
+
+      <header class="camp-head toy-head" data-reveal>
+        <h1>🍬 软糖玩具 · Gummy Toy</h1>
+        <p>倒出来的五只软糖小熊——红、橙、黄、绿和透明各一只。抓住头、耳朵或手脚拉长、压扁，甩出去再松手，它们会自己弹回来。</p>
+      </header>
+
+      <section class="toy-wrap">
+        <div class="toy-stage" data-toy>
+          <canvas class="toy-canvas" data-toy-canvas aria-label="软糖小熊玩具场景：可以抓住小熊的头、耳朵或手脚拖动"></canvas>
+          <p class="toy-hint" data-toy-hint>正在把软糖倒出来…</p>
+          <div class="toy-fallback" data-toy-fallback hidden>
+            <strong>3D 组件没能加载出来</strong>
+            <p>这个玩具要用到本地的 three.js 文件（assets/vendor/three.min.js）。请确认它还在 assets/vendor 文件夹里，然后刷新页面。</p>
+          </div>
+        </div>
+        <div class="toy-controls">
+          <label class="toy-slider">
+            <span>晃动程度</span>
+            <input type="range" min="0" max="100" value="55" step="1" data-toy-wobble aria-label="晃动程度">
+            <output data-toy-wobble-out>55%</output>
+          </label>
+          <button class="btn btn-primary" type="button" data-toy-pour>再倒一把</button>
+        </div>
+        <p class="toy-note">抓住的是头、耳朵或手脚；松手会回弹，甩得够快还能抛出去。小熊撞在一起会互相挤扁。</p>
+      </section>
+
+      <footer class="footer">
+        <a class="brand" href="index.html">
+          <img src="assets/img/mascot-face.png" alt="">
+          <span>Ren 的小天地</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">封面页面</a>
+          <a href="home.html">我的主页</a>
+          <a href="detail.html">兴趣爱好</a>
+          <a href="treehouse.html">留言树屋</a>
+          <a href="toy.html">软糖玩具</a>
+          <a href="dress.html">换装小屋</a>
+        </div>
+        <p>© <span data-year>2026</span> Ren. 保留所有权利。纯静态页面，没有外部依赖。</p>
+      </footer>
+    </div>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/toy-mascot.js"></script>
+  <script src="assets/js/toy.js"></script>
+</body>
+</html>

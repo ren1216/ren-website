@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>换装小屋 · Ren</title>
+  <meta name="description" content="给软糖小团子挑衣服、鞋子、帽子、围巾、墨镜、气球和颜色，起个名字，生成横屏成品海报，再把它送进油画草地上的大合照。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <nav class="side-nav" aria-label="主导航">
+    <ul>
+      <li><a href="index.html"><span class="ic">🏠</span>封面页面</a></li>
+      <li><a href="home.html"><span class="ic">🌻</span>我的主页</a></li>
+      <li><a href="detail.html"><span class="ic">🎈</span>兴趣爱好</a></li>
+      <li><a href="treehouse.html"><span class="ic">🏡</span>留言树屋</a></li>
+      <li><a href="toy.html"><span class="ic">🍬</span>软糖玩具</a></li>
+      <li><a href="dress.html" class="is-active" aria-current="page"><span class="ic">👒</span>换装小屋</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="page-inner">
+
+      <header class="camp-head dress-head" data-reveal>
+        <h1>👒 换装小屋 · Dress Up</h1>
+        <p>给软糖小团子挑衣服、鞋子、帽子、围巾、墨镜、气球，再换个颜色、起个名字；完成后的样子会出现在横屏成品海报上，点「加入大合照」还能把它送进油画草地上的合照里。</p>
+      </header>
+
+      <section class="dress-wrap" data-reveal>
+        <div class="dress-stage" data-dress-stage>
+          <p class="dress-plate" data-dress-plate>布丁</p>
+        </div>
+
+        <div class="dress-panel">
+          <div class="dress-row">
+            <label class="dress-label" for="dress-name">名字</label>
+            <div class="dress-name-row">
+              <input class="input" id="dress-name" type="text" maxlength="12" autocomplete="off" placeholder="给它起个名字" data-dress-name>
+              <button class="btn btn-ghost" type="button" data-dress-name-random>🎲 随机</button>
+            </div>
+          </div>
+
+          <div class="dress-row">
+            <span class="dress-label">颜色</span>
+            <div class="dress-options" data-dress-group="color"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">衣服</span>
+            <div class="dress-options" data-dress-group="clothes"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">鞋子</span>
+            <div class="dress-options" data-dress-group="shoes"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">帽子</span>
+            <div class="dress-options" data-dress-group="hat"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">围巾</span>
+            <div class="dress-options" data-dress-group="scarf"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">墨镜</span>
+            <div class="dress-options" data-dress-group="glasses"></div>
+          </div>
+          <div class="dress-row">
+            <span class="dress-label">气球</span>
+            <div class="dress-options" data-dress-group="balloon"></div>
+          </div>
+
+          <div class="dress-actions">
+            <button class="btn btn-primary" type="button" data-dress-join>加入大合照</button>
+            <button class="btn btn-ghost" type="button" data-dress-random>🎲 随机一套</button>
+            <button class="btn btn-ghost" type="button" data-dress-reset>重来</button>
+          </div>
+          <p class="dress-status" data-dress-status role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="poster-wrap" data-reveal>
+        <div class="section-head">
+          <span class="kicker">FINISHED</span>
+          <h2>成品海报</h2>
+          <p>设计完成后的样子就在这张横屏大图上；点「加入大合照」，它还会站进下面的油画草地。</p>
+        </div>
+        <div class="poster" data-poster>
+          <span class="poster-sign">👒 换装小屋 · 成品</span>
+          <p class="poster-name" data-poster-name>布丁</p>
+        </div>
+      </section>
+
+      <section class="group-wrap" data-reveal>
+        <div class="section-head">
+          <span class="kicker">GROUP PHOTO</span>
+          <h2>大合照</h2>
+          <p data-group-count>油画草地上站着一群软糖小团子。</p>
+        </div>
+        <div class="group-photo" data-group-photo></div>
+        <div class="group-actions">
+          <button class="btn btn-ghost" type="button" data-dress-share>复制分享链接</button>
+          <button class="btn btn-ghost" type="button" data-dress-clear>清空我的创作</button>
+        </div>
+        <input class="input dress-link" type="text" readonly hidden data-dress-link aria-label="分享链接">
+        <p class="toy-note">你的创作保存在这台设备的浏览器里；把分享链接发给别人，对方打开就能在自己的合照里看到它。</p>
+      </section>
+
+      <footer class="footer">
+        <a class="brand" href="index.html">
+          <img src="assets/img/mascot-face.png" alt="">
+          <span>Ren 的小天地</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">封面页面</a>
+          <a href="home.html">我的主页</a>
+          <a href="detail.html">兴趣爱好</a>
+          <a href="treehouse.html">留言树屋</a>
+          <a href="toy.html">软糖玩具</a>
+          <a href="dress.html">换装小屋</a>
+        </div>
+        <p>© <span data-year>2026</span> Ren. 保留所有权利。纯静态页面，没有外部依赖。</p>
+      </footer>
+    </div>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dress.js"></script>
+</body>
+</html>

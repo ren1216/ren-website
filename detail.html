@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>兴趣营地 · Ren</title>
+  <meta name="description" content="Ren 的兴趣营地：音乐、阅读、运动、摄影，四个可以慢慢逛的角落。">
+  <meta name="author" content="Ren">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <nav class="side-nav" aria-label="主导航">
+    <ul>
+      <li><a href="index.html"><span class="ic">🏠</span>封面页面</a></li>
+      <li><a href="home.html"><span class="ic">🌻</span>我的主页</a></li>
+      <li><a href="detail.html" class="is-active" aria-current="page"><span class="ic">🎈</span>兴趣爱好</a></li>
+      <li><a href="treehouse.html"><span class="ic">🏡</span>留言树屋</a></li>
+      <li><a href="toy.html"><span class="ic">🍬</span>软糖玩具</a></li>
+      <li><a href="dress.html"><span class="ic">👒</span>换装小屋</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="page-inner">
+
+      <header class="camp-head" data-reveal>
+        <h1>🌳 兴趣营地 · Explore My Passions</h1>
+        <p>每个人心中，都有一片属于自己的「兴趣森林」——那里没有标准答案，也不需要完成目标</p>
+        <p>我的这片营地里，藏着声音、光影、故事、色彩，还有热爱</p>
+        <p>你将看到的，是我如何在音乐里舒展情绪，在文字中沉淀思考，在奔跑和快门中感受生活的脉搏</p>
+        <p>欢迎你走进这片营地，也许你会发现，我们热爱的事情，竟然有那么多重叠的部分</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="兴趣分类" data-reveal>
+        <a class="tab is-active" href="#music" data-tab="music" role="tab" aria-selected="true">🎵 音乐</a>
+        <a class="tab" href="#reading" data-tab="reading" role="tab" aria-selected="false">📖 阅读</a>
+        <a class="tab" href="#sport" data-tab="sport" role="tab" aria-selected="false">🏃 运动</a>
+        <a class="tab" href="#photo" data-tab="photo" role="tab" aria-selected="false">📷 摄影</a>
+      </div>
+
+      <!-- 音乐（下面的歌名与句子是示例内容，可直接替换） -->
+      <section class="panel is-active" id="music" data-panel="music" role="tabpanel">
+        <div class="panel-title"><h2>🎵 音乐</h2></div>
+        <p class="panel-sub">🎧 我的私藏 CD —— 有些旋律，是某段时光的地标，它们陪我走过低谷，也见证了闪光。把鼠标放在唱片上，它会转起来。</p>
+        <div class="vinyls">
+          <article class="vinyl-card card" style="--label:#FF9E7D">
+            <div class="vinyl" aria-hidden="true"></div>
+            <h3>《不眠之夜》</h3>
+            <p class="quote">「越到深夜越清醒，大概这就是它最迷人的地方。」</p>
+          </article>
+          <article class="vinyl-card card" style="--label:#FFC24B">
+            <div class="vinyl" aria-hidden="true"></div>
+            <h3>《天赋》</h3>
+            <p class="quote">「有人天生就会发光，听着听着，也想成为那样的人。」</p>
+          </article>
+          <article class="vinyl-card card" style="--label:#8FD0CF">
+            <div class="vinyl" aria-hidden="true"></div>
+            <h3>《失眠》</h3>
+            <p class="quote">「睡不着的时候，就让它陪我把这一夜慢慢熬过去。」</p>
+          </article>
+        </div>
+        <div class="card" style="margin-top:26px;text-align:center" data-reveal>
+          <p style="margin:0;color:var(--cocoa-2)">写代码的时候，我习惯戴上耳机，让歌单在背后循环播放——它不打扰我，只是让时间过得温柔一点。</p>
+        </div>
+      </section>
+
+      <!-- 阅读（书名与句子是示例内容，可直接替换） -->
+      <section class="panel" id="reading" data-panel="reading" role="tabpanel">
+        <div class="panel-title"><h2>📖 阅读</h2></div>
+        <p class="panel-sub">📚 我的书架 —— 代码之外，最爱钻进别人的故事里。翻开一本，就像去别人的人生里借住几天。</p>
+        <div class="books">
+          <article class="book-card card">
+            <div class="book has-cover" aria-hidden="true"><img src="assets/img/books/book-01.jpg" alt="" loading="lazy"></div>
+            <h3>《诡秘之主》</h3>
+            <p class="by">爱潜水的乌贼</p>
+            <p class="quote">克苏鲁风的蒸汽朋克，一个普通人一步步踏入非凡世界的故事。</p>
+          </article>
+          <article class="book-card card">
+            <div class="book has-cover" aria-hidden="true"><img src="assets/img/books/book-02.jpg" alt="" loading="lazy"></div>
+            <h3>《重生之将门毒后》</h3>
+            <p class="by">千山茶客</p>
+            <p class="quote">前世满门被灭，重活一世，她步步为营，把命运重新握回手里。</p>
+          </article>
+          <article class="book-card card">
+            <div class="book has-cover" aria-hidden="true"><img src="assets/img/books/book-03.jpg" alt="" loading="lazy"></div>
+            <h3>《诸神愚戏》</h3>
+            <p class="by">一月九十秋</p>
+            <p class="quote">诸神设局，凡人入局，一场接一场的智斗与反转。</p>
+          </article>
+          <article class="book-card card">
+            <div class="book has-cover" aria-hidden="true"><img src="assets/img/books/book-04.jpg" alt="" loading="lazy"></div>
+            <h3>《黑莲花攻略手册》</h3>
+            <p class="by">白羽摘雕弓</p>
+            <p class="quote">穿进书里，要攻略的偏偏是那个心狠手辣的黑莲花。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 运动 -->
+      <section class="panel" id="sport" data-panel="sport" role="tabpanel">
+        <div class="panel-title"><h2>🏃 运动</h2></div>
+        <p class="panel-sub">👟 运动打卡 —— 每天五公里，用来想清楚问题。跑不动的时候就慢慢走，走着走着，答案自己会冒出来。</p>
+        <div class="sports">
+          <article class="sport-card card">
+            <div class="ic">🏃</div>
+            <h3>跑步</h3>
+            <span class="stat">每天 5 公里</span>
+            <div class="week" aria-label="本周打卡 5 天">
+              <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span>
+            </div>
+          </article>
+          <article class="sport-card card">
+            <div class="ic">🏸</div>
+            <h3>羽毛球</h3>
+            <span class="stat">每周 2 次</span>
+            <div class="week" aria-label="本周打卡 2 天">
+              <span class="on"></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span>
+            </div>
+          </article>
+          <article class="sport-card card">
+            <div class="ic">🚴</div>
+            <h3>骑行</h3>
+            <span class="stat">周末 20 公里</span>
+            <div class="week" aria-label="本周打卡 1 天">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 摄影 -->
+      <section class="panel" id="photo" data-panel="photo" role="tabpanel">
+        <div class="panel-title"><h2>📷 摄影</h2></div>
+        <p class="panel-sub">🖼️ 我的相册 —— 把路过的光和影存下来。左右拖动切换照片，点一张就把它展开。</p>
+        <div class="fold-gallery" data-fold aria-label="相册：9 张照片">
+          <figure class="fold-item is-active" tabindex="0" aria-expanded="true">
+            <img src="assets/img/photos/photo-01.jpg" alt="秋日水杉林" loading="lazy">
+            <figcaption><span class="fold-title">秋日水杉林</span><span class="fold-date">2026.11.29</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-02.jpg" alt="湖畔垂柳" loading="lazy">
+            <figcaption><span class="fold-title">湖畔垂柳</span><span class="fold-date">2026.11.29</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-03.jpg" alt="校园的秋" loading="lazy">
+            <figcaption><span class="fold-title">校园的秋</span><span class="fold-date">2026.11.20</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-04.jpg" alt="银杏落了满地" loading="lazy">
+            <figcaption><span class="fold-title">银杏落了满地</span><span class="fold-date">2026.11.19</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-05.jpg" alt="夜色里的老街" loading="lazy">
+            <figcaption><span class="fold-title">夜色里的老街</span><span class="fold-date">2026.10.31</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-06.jpg" alt="山里的石阶" loading="lazy">
+            <figcaption><span class="fold-title">山里的石阶</span><span class="fold-date">2026.10.30</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-07.jpg" alt="傍晚的云" loading="lazy">
+            <figcaption><span class="fold-title">傍晚的云</span><span class="fold-date">2026.09.25</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-08.jpg" alt="清晨的队列" loading="lazy">
+            <figcaption><span class="fold-title">清晨的队列</span><span class="fold-date">2026.09.11</span></figcaption>
+          </figure>
+          <figure class="fold-item" tabindex="0" aria-expanded="false">
+            <img src="assets/img/photos/photo-09.jpg" alt="开学典礼" loading="lazy">
+            <figcaption><span class="fold-title">开学典礼</span><span class="fold-date">2026.09.08</span></figcaption>
+          </figure>
+        </div>
+        <div class="fold-nav">
+          <button class="fold-btn" type="button" data-fold-prev aria-label="上一张">‹</button>
+          <span class="fold-count" data-fold-count>1 / 9</span>
+          <button class="fold-btn" type="button" data-fold-next aria-label="下一张">›</button>
+        </div>
+        <p class="photo-note">左右拖动切换照片；点一张（或把鼠标移上去）就把它展开，其余的收成窄条。</p>
+      </section>
+
+      <section class="section" data-reveal>
+        <div class="cta-band">
+          <div>
+            <h2>逛得怎么样？</h2>
+            <p>如果这里有哪首歌、哪本书让你想起了自己，去留言树屋告诉我吧。</p>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="treehouse.html">去留言树屋</a>
+            <a class="btn btn-ghost" href="home.html">回到我的主页</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a class="brand" href="index.html">
+          <img src="assets/img/mascot-face.png" alt="">
+          <span>Ren 的小天地</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">封面页面</a>
+          <a href="home.html">我的主页</a>
+          <a href="detail.html">兴趣爱好</a>
+          <a href="treehouse.html">留言树屋</a>
+          <a href="toy.html">软糖玩具</a>
+          <a href="dress.html">换装小屋</a>
+        </div>
+        <p>© <span data-year>2026</span> Ren. 保留所有权利。纯静态页面，没有外部依赖。</p>
+      </footer>
+    </div>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
